@@ -109,7 +109,6 @@ wireshark-qt
 wofi
 wtype
 yay
-yay-debug
 zip
 zoxide
 zsh
