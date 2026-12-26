@@ -12,11 +12,13 @@ clang
 cmake
 dirb
 discord
+displaylink
 docker
 docker-compose
 dosfstools
 dunst
 efibootmgr
+evdi-dkms
 evince
 eza
 fastfetch
@@ -96,6 +98,7 @@ transmission-cli
 ttf-fira-code
 typescript-language-server
 unzip
+usbutils
 vagrant
 valgrind
 vim
